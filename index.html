@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroGestão - Economia e Mercado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Gestão</span></div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>O Futuro do Agro Passa pela Gestão Inteligente</h1>
+            <p>Análises de mercado, estratégias econômicas e inteligência financeira para o produtor rural moderno.</p>
+            <a href="#pilares" class="btn">Explorar Temas</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="container">
+        <h2>Economia, Gestão & Mercado</h2>
+        <p class="section-subtitle">Os três fatores que determinam o sucesso do agronegócio global.</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Segurança Alimentar</h3>
+                <p>O papel estratégico das exportações frente ao crescimento populacional global e a geopolítica das commodities.</p>
+            </div>
+            <div class="card">
+                <h3>Logística e Escoamento</h3>
+                <p>Os desafios da infraestrutura: portos, ferrovias e rodovias impactando diretamente a margem de lucro do produtor.</p>
+            </div>
+            <div class="card">
+                <h3>Financiamento Verde</h3>
+                <p>Como o crédito privado, as *Green Bonds* (títulos verdes) e os seguros agrícolas protegem e financiam a safra.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="bg-light">
+        <div class="container text-center">
+            <h2>Simulador de Tendência de Margem</h2>
+            <p>Selecione o cenário atual para ver uma estimativa rápida de comportamento do mercado.</p>
+            
+            <div class="simulador-box">
+                <button onclick="calcularTendencia('alta')">Dólar em Alta + Demanda Forte</button>
+                <button onclick="calcularTendencia('baixa')">Supersafra Global + Custos Altos</button>
+                <button onclick="calcularTendencia('estavel')">Mercado Equilibrado</button>
+            </div>
+            
+            <div id="resultado-simulacao" class="resultado">
+                Clique em um cenário acima para ver a análise.
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroGestão. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
